@@ -1,0 +1,47 @@
+model:
+  model_type: regressive
+  arch: EncDecVitB/8
+  patch_size: 8
+  pretrained_vggt: false
+  attention_to_features_type: bidirectional_cross_attention
+  camera_mode: pred_state_hybrid
+  ray_field_adapter:
+    enabled: false
+  state_camera_adapter:
+    enabled: true
+    state_dim: 10
+    hidden_dim: 256
+    source_feature_dim: 128
+    view_embed_dim: 32
+    num_view_embeddings: 4
+    uv_condition_dim: 64
+    uv_lowres_hw: [45, 80]
+    max_rot_deg: 180.0
+    max_trans_norm: 0.75
+    max_uv_offset_px: 4.0
+    warm_start_rot_deg: 15.0
+    warm_start_trans_norm: 0.10
+    limit_warmup_steps: 0
+    detach_reconstruction_features: true
+    state_token_dropout: 0.1
+  antiblock_refiner:
+    enabled: true
+    token_dim: 128
+    hidden_dim: 96
+    residual_scale: 0.2
+
+data:
+  path_remap: null
+  frame_cache:
+    enabled: false
+    image_ext: jpg
+  im_size_hw: [180, 320]
+  pred_state:
+    enabled: true
+    manifest_field: pred_state
+    state_type: state_pose_7d
+    state_stats_path: ${AURORAWORLD_WEIGHTS_ROOT}/stat_state_pose_7d.json
+    calibration_path: ${AURORAWORLD_WEIGHTS_ROOT}/droid_virtual_wrist_calibration.json
+    filter_calibration_outliers: true
+
+checkpoint_path: ${AURORAWORLD_WEIGHTS_ROOT}/lagernvs_hybrid.pt

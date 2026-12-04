@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use AuroraWorld, please cite the associated paper."
+title: "AuroraWorld: Structured 4D World Modeling for Exo-to-Ego Video Generation in Robot Manipulation"
+type: software
+version: 0.1.0
+authors:
+  - family-names: "Xue"
+    given-names: "Hao"
+  - family-names: "Zhang"
+    given-names: "Peng-Fei"
+  - family-names: "Cheng"
+    given-names: "Ying"
+  - family-names: "Zhu"
+    given-names: "Lanyun"
+  - family-names: "Zhu"
+    given-names: "Lei"
+  - family-names: "Shen"
+    given-names: "Heng Tao"

@@ -1,0 +1,16 @@
+AuroraWorld is a mixed-license research source distribution.
+
+Code under src/auroraworld, src/event_keyframes, and the AuroraWorld-specific
+glue in components/idm and components/world_model is provided under the Apache
+License 2.0 in LICENSES/Apache-2.0.txt, unless a file states otherwise.
+
+The LagerNVS-derived implementation under components/view_synthesis is subject
+to the FAIR Noncommercial Research License in
+LICENSES/LicenseRef-FAIR-LagerNVS.txt. It is restricted to noncommercial research use.
+
+VGGT-derived files under components/view_synthesis/lagernvs/vggt are subject
+to the terms in LICENSES/LicenseRef-VGGT.txt. GR00T-Dreams-derived files retain
+their Apache-2.0 notices; a copy is in LICENSES/Apache-2.0.txt.
+
+See NOTICE for the path-level attribution and provenance.
+Nothing in this file replaces or broadens the terms of a third-party license.

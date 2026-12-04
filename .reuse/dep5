@@ -1,0 +1,44 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: AuroraWorld
+
+Files: *
+Copyright: 2026 AuroraWorld Authors
+License: Apache-2.0
+
+Files: examples/episode1/*.mp4
+ examples/episode2/*.mp4
+ examples/episode3/*.mp4
+Copyright: DROID Dataset Authors
+License: CC-BY-4.0
+
+Files: components/idm/gr00t/*
+ components/idm/auroraworld_idm/*
+Copyright: 2025 NVIDIA CORPORATION & AFFILIATES
+ 2026 AuroraWorld Authors
+License: Apache-2.0
+
+Files: components/world_model/diffsynth/*
+ components/world_model/auroraworld_world/*
+Copyright: ModelScope DiffSynth-Studio Authors
+ 2026 AuroraWorld Authors
+License: Apache-2.0
+
+Files: components/view_synthesis/lagernvs/*
+Copyright: Meta Platforms, Inc. and affiliates
+ 2026 AuroraWorld Authors
+License: LicenseRef-FAIR-LagerNVS
+
+Files: components/view_synthesis/lagernvs/vggt/*
+Copyright: Meta Platforms, Inc. and affiliates
+License: LicenseRef-VGGT
+
+Files: components/view_synthesis/lagernvs/vggt/layers/attention.py
+ components/view_synthesis/lagernvs/vggt/layers/block.py
+ components/view_synthesis/lagernvs/vggt/layers/layer_scale.py
+ components/view_synthesis/lagernvs/vggt/layers/mlp.py
+ components/view_synthesis/lagernvs/vggt/layers/patch_embed.py
+ components/view_synthesis/lagernvs/vggt/layers/rope.py
+ components/view_synthesis/lagernvs/vggt/layers/swiglu_ffn.py
+ components/view_synthesis/lagernvs/vggt/layers/vision_transformer.py
+Copyright: Meta Platforms, Inc. and affiliates
+License: Apache-2.0

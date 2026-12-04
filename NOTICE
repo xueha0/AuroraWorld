@@ -1,0 +1,46 @@
+AuroraWorld
+Copyright 2026 AuroraWorld Authors
+
+Path-level license map
+======================
+
+src/auroraworld/**
+src/event_keyframes/**
+    AuroraWorld Authors; Apache License 2.0.
+
+components/idm/gr00t/**
+components/idm/auroraworld_idm/**
+    NVIDIA Corporation and affiliates, with AuroraWorld modifications;
+    Apache License 2.0, provided in LICENSES/Apache-2.0.txt.
+
+components/view_synthesis/lagernvs/**
+    Meta Platforms, Inc. and affiliates, with AuroraWorld modifications;
+    FAIR Noncommercial Research License, except files carrying a more specific
+    VGGT/Apache notice.
+
+components/view_synthesis/tests/**
+components/view_synthesis/README.md
+    AuroraWorld Authors; Apache License 2.0.
+
+components/view_synthesis/lagernvs/vggt/**
+    Meta Platforms, Inc. and affiliates; VGGT license or Apache License 2.0 as
+    stated in the individual source file.
+
+components/world_model/diffsynth/**
+    ModelScope DiffSynth-Studio authors, with AuroraWorld modifications;
+    Apache License 2.0.
+
+components/world_model/auroraworld_world/**
+    AuroraWorld Authors, with portions derived from DiffSynth-Studio;
+    Apache License 2.0.
+
+examples/episode1/**
+examples/episode2/**
+examples/episode3/**
+    Source data: DROID Success (High-Quality Extrinsics),
+    https://huggingface.co/datasets/jnogga/droid_success_high_quality;
+    CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.
+    Left, right, and ground-truth wrist videos were clipped and re-encoded
+    from DROID. No predicted videos are included.
+
+The upstream copyright and license headers are intentionally retained.

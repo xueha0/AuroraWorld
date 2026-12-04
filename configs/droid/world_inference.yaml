@@ -1,0 +1,47 @@
+dataset:
+  dataset_base_path: ${AURORAWORLD_DATA_ROOT}
+  dataset_metadata_path: ${AURORAWORLD_DATA_ROOT}/manifests/val_anchors.jsonl
+model:
+  model_paths: models/Wan2.1-Fun-V1.1-1.3B-InP
+  load_modules: dit,text:emb,vae,image,action:noise
+training:
+  task: cross_view_stage2
+  seed: 42
+video:
+  height: 180
+  width: 320
+  resize_mode: fit
+  num_frames: 81
+  num_history_frames: 1
+state:
+  state_type: state_pose_7d
+  state_stat_path: null
+cross_view:
+  cross_view_source_views: 0,1
+  cross_view_target_view: 2
+  cross_view_placeholder_mode: zeros
+  cross_view_source_loss_weight: 0.8
+  cross_view_old_branch_dropout: 0.0
+  cross_view_projector_hidden_dim: 512
+  cross_view_source_injection_mode: temporal_local
+  cross_view_source_window_radius: 1
+  cross_view_temp_loss_weight: 0.1
+  cross_view_state_loss_weight: 0.05
+  cross_view_old_branch_dropout_schedule: linear_warmup_to_high
+  cross_view_legacy_branch_schedule: null
+  cross_view_disable_legacy_image_branch: 0
+  anchor_bank_root: ${AURORAWORLD_RUN_ROOT}/anchor_bank
+  anchor_condition_cache_path: ${AURORAWORLD_RUN_ROOT}/cache/anchor_conditions
+  cross_view_3d_noise_prior_mode: dynamic_view_action
+  cross_view_3d_noise_prior_weight: 0.5
+  cross_view_3d_noise_anchor_attenuation: 1.0
+  scene_token_checkpoint: ${AURORAWORLD_WEIGHTS_ROOT}/lagernvs_hybrid.pt
+  scene_token_pool_size: 512
+  geometry_sidecar_cache_path: ${AURORAWORLD_RUN_ROOT}/cache/geometry
+  geometry_use_camera_tokens: 1
+  geometry_target_camera_mode: none
+  geometry_scene_token_source: camera_aware_sidecar
+  alignment_loss_weight: 0.0
+  alignment_loss_warmup_ratio: 0.0
+other:
+  state_loader: predicted
